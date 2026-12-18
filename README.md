@@ -26,6 +26,21 @@
 
 ---
 
+### 🚀 Featured Repositories & Tools
+
+| Project / Tool | What It Does | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **IoT Automatic Soil Moisture Measurement System** | Automated soil moisture monitoring system built with ESP32 / NodeMCU hardware. | `IoT` `ESP32` `NodeMCU` `C/C++` | [Repo](https://github.com/zolmkoz/IoT-Automatic-Soil-Moisture-Measurement-System-With-EPS32-NodeMCU) |
+| **WebBookStore** | Web-based bookstore application for browsing and managing book listings. | `Web` `Full-Stack` | [Repo](https://github.com/zolmkoz/WebBookStore) |
+| **Lò Video** | Windows desktop utility for quick video trimming/media editing and standalone packaging. | `Python` `Tkinter` `FFmpeg` `PyInstaller` | [Repo](https://github.com/zolmkoz/L-Video) |
+
+#### Highlights
+- **IoT Automatic Soil Moisture Measurement System:** Combines microcontroller hardware with automated sensor reading for practical soil moisture tracking.
+- **WebBookStore:** A web application project centered on online bookstore functionality and storefront flows.
+- **Lò Video:** A lightweight Python desktop tool focused on fast media cutting/conversion on Windows without heavy editing software.
+
+---
+
 ### 📊 GitHub Overview
 
 <p align="left">
